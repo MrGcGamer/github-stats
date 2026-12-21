@@ -134,25 +134,25 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f34b7d; 
-  width: 51.886%;
+  width: 51.876%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 27.852%;
+  width: 27.847%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 6.757%;
+  width: 6.775%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 5.186%;
+  width: 5.185%;
 " class="progress-item"></span><span style="
   background-color: #438eff; 
   width: 2.384%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 1.506%;
+  width: 1.505%;
 " class="progress-item"></span><span style="
   background-color: #000; 
-  width: 0.941%;
+  width: 0.940%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
   width: 0.717%;
@@ -164,7 +164,7 @@ div.ellipsis {
   width: 0.418%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.254%;
+  width: 0.255%;
 " class="progress-item"></span><span style="
   background-color: #ff5a03; 
   width: 0.252%;
@@ -179,7 +179,7 @@ div.ellipsis {
   width: 0.203%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.182%;
+  width: 0.181%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
   width: 0.153%;
@@ -248,7 +248,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C++</span>
-  <span class="percent">51.89%</span>
+  <span class="percent">51.88%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -280,7 +280,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">6.76%</span>
+  <span class="percent">6.78%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -296,7 +296,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">5.19%</span>
+  <span class="percent">5.18%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
