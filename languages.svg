@@ -134,19 +134,19 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #f34b7d; 
-  width: 51.876%;
+  width: 51.856%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
-  width: 27.847%;
+  width: 27.836%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 6.775%;
+  width: 6.804%;
 " class="progress-item"></span><span style="
   background-color: #A97BFF; 
-  width: 5.185%;
+  width: 5.183%;
 " class="progress-item"></span><span style="
   background-color: #438eff; 
-  width: 2.384%;
+  width: 2.383%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
   width: 1.505%;
@@ -158,7 +158,7 @@ div.ellipsis {
   width: 0.717%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 0.438%;
+  width: 0.444%;
 " class="progress-item"></span><span style="
   background-color: #DA3434; 
   width: 0.418%;
@@ -248,7 +248,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C++</span>
-  <span class="percent">51.88%</span>
+  <span class="percent">51.86%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -264,7 +264,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C</span>
-  <span class="percent">27.85%</span>
+  <span class="percent">27.84%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -280,7 +280,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">6.78%</span>
+  <span class="percent">6.80%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -328,7 +328,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">C#</span>
-  <span class="percent">1.51%</span>
+  <span class="percent">1.50%</span>
 </li>
 <li style="animation-delay: 1050ms;">
   <svg 
@@ -408,7 +408,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Makefile</span>
-  <span class="percent">0.25%</span>
+  <span class="percent">0.26%</span>
 </li>
 <li style="animation-delay: 1800ms;">
   <svg 
